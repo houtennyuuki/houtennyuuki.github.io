@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>東方を盗む - 全変異データ解析報告書 (完全統合版)</title>
+    <style>
+        :root {
+            --bg: #0d1117; --card: #161b22; --text: #c9d1d9;
+            --common: #ffffff; --rare: #0073ff; --epic: #ef0fff;
+            --legendary: #ffce0b; --mythic: #ff0004; --secret: #58a6ff;
+            --event: #e207ff;
+            --gold: #ffcc00; --night: #7b61ff;
+            --rainbow: #0ad9dd; --morning: #ffaa00;
+        }
+        body { font-family: 'Hiragino Kaku Gothic Pro', 'Meiryo', sans-serif; background: var(--bg); color: var(--text); padding: 20px; }
+        .header { text-align: center; margin-bottom: 30px; border-bottom: 2px solid #30363d; padding-bottom: 20px; }
+        h1 { font-size: 2.2em; color: #f0f6fc; margin: 0; }
+        .game-title { font-size: 1.1em; color: #8b949e; letter-spacing: 5px; }
+        .table-container { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,0.5); min-width: 1100px; }
+        th { background: #21262d; padding: 12px; text-align: left; font-size: 0.75em; color: #8b949e; text-transform: uppercase; white-space: nowrap; }
+        td { padding: 12px 15px; border-bottom: 1px solid #30363d; font-size: 0.85em; }
+        tr:hover { background: #1f242c; }
+        .badge { padding: 3px 8px; border-radius: 20px; font-size: 0.75em; font-weight: bold; }
+        .common { border: 1px solid var(--common); color: var(--common); }
+        .rare { background: rgba(0, 115, 255, 0.2); border: 1px solid var(--rare); color: var(--rare); }
+        .epic { background: rgba(239, 15, 255, 0.2); border: 1px solid var(--epic); color: var(--epic); }
+        .legendary { background: rgba(255, 206, 11, 0.2); border: 1px solid var(--legendary); color: var(--legendary); }
+        .mythic { background: rgba(255, 0, 4, 0.2); border: 1px solid var(--mythic); color: var(--mythic); }
+        .secret { background: linear-gradient(45deg, #000, #333); border: 1px solid #fff; color: #fff; animation: glow 2s infinite alternate; }
+        .event { background: rgba(226, 7, 255, 0.2); border: 1px solid var(--event); color: var(--event); }
+        @keyframes glow { from { box-shadow: 0 0 5px #fff; } to { box-shadow: 0 0 15px #58a6ff; } }
+        .score-text { font-family: 'Consolas', monospace; font-weight: bold; color: #39d353; }
+        .score-gold { color: var(--gold); }
+        .score-night { color: var(--night); }
+        .score-morning { color: var(--morning); }
+        .score-rainbow { color: var(--rainbow); text-shadow: 0 0 5px rgba(10, 217, 221, 0.4); }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <div class="game-title">Project: Stealing Touhou</div>
+    <h1>東方を盗む - 全キャラ変異データ報告書</h1>
+    <p style="color: #8b949e; font-size: 0.85em;">倍率：Gold(1.5x) / Night(2x) / Morning(3x) / Rainbow(10x)</p>
+</div>
+
+<div class="table-container">
+<table>
+    <thead>
+        <tr>
+            <th>名前</th>
+            <th>レア度</th>
+            <th>通常</th>
+            <th>Gold (1.5x)</th>
+            <th>Night (2x)</th>
+            <th>Morning (3x)</th>
+            <th>Rainbow (10x)</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td>古明地こいし</td><td><span class="badge secret">SECRET</span></td><td class="score-text">100,000</td><td class="score-text score-gold">150,000</td><td class="score-text score-night">200,000</td><td class="score-text score-morning">300,000</td><td class="score-text score-rainbow">1,000,000</td></tr>
+        <tr><td>フランドール・S</td><td><span class="badge secret">SECRET</span></td><td class="score-text">70,000</td><td class="score-text score-gold">105,000</td><td class="score-text score-night">140,000</td><td class="score-text score-morning">210,000</td><td class="score-text score-rainbow">700,000</td></tr>
+        <tr><td>秦こころ</td><td><span class="badge secret">SECRET</span></td><td class="score-text">50,000</td><td class="score-text score-gold">75,000</td><td class="score-text score-night">100,000</td><td class="score-text score-morning">150,000</td><td class="score-text score-rainbow">500,000</td></tr>
+
+        <tr><td>機関車霊夢</td><td><span class="badge event">EVENT</span></td><td class="score-text">75,000</td><td class="score-text score-gold">112,500</td><td class="score-text score-night">150,000</td><td class="score-text score-morning">225,000</td><td class="score-text score-rainbow">750,000</td></tr>
+        <tr><td>Event LB</td><td><span class="badge event">EVENT</span></td><td class="score-text">60,000</td><td class="score-text score-gold">90,000</td><td class="score-text score-night">120,000</td><td class="score-text score-morning">180,000</td><td class="score-text score-rainbow">600,000</td></tr>
+
+        <tr><td>Mythic LB</td><td><span class="badge mythic">MYTHIC</span></td><td class="score-text">30,000</td><td class="score-text score-gold">45,000</td><td class="score-text score-night">60,000</td><td class="score-text score-morning">90,000</td><td class="score-text score-rainbow">300,000</td></tr>
+        <tr><td>西行寺幽々子</td><td><span class="badge mythic">MYTHIC</span></td><td class="score-text">5,000</td><td class="score-text score-gold">7,500</td><td class="score-text score-night">10,000</td><td class="score-text score-morning">15,000</td><td class="score-text score-rainbow">50,000</td></tr>
+        <tr><td>博麗霊夢</td><td><span class="badge mythic">MYTHIC</span></td><td class="score-text">4,000</td><td class="score-text score-gold">6,000</td><td class="score-text score-night">8,000</td><td class="score-text score-morning">12,000</td><td class="score-text score-rainbow">40,000</td></tr>
+        <tr><td>霧雨魔理沙</td><td><span class="badge mythic">MYTHIC</span></td><td class="score-text">3,500</td><td class="score-text score-gold">5,250</td><td class="score-text score-night">7,000</td><td class="score-text score-morning">10,500</td><td class="score-text score-rainbow">35,000</td></tr>
+
+        <tr><td>Rare LB</td><td><span class="badge legendary">LEGENDARY</span></td><td class="score-text">20,000</td><td class="score-text score-gold">30,000</td><td class="score-text score-night">40,000</td><td class="score-text score-morning">60,000</td><td class="score-text score-rainbow">200,000</td></tr>
+        <tr><td>東風谷早苗</td><td><span class="badge legendary">LEGENDARY</span></td><td class="score-text">500</td><td class="score-text score-gold">750</td><td class="score-text score-night">1,000</td><td class="score-text score-morning">1,500</td><td class="score-text score-rainbow">5,000</td></tr>
+        <tr><td>ルーミア (新規)</td><td><span class="badge legendary">LEGENDARY</span></td><td class="score-text">450</td><td class="score-text score-gold">675</td><td class="score-text score-night">900</td><td class="score-text score-morning">1,350</td><td class="score-text score-rainbow">4,500</td></tr>
+        <tr><td>古明地さとり</td><td><span class="badge legendary">LEGENDARY</span></td><td class="score-text">300</td><td class="score-text score-gold">450</td><td class="score-text score-night">600</td><td class="score-text score-morning">900</td><td class="score-text score-rainbow">3,000</td></tr>
+        <tr><td>レミリア・S</td><td><span class="badge legendary">LEGENDARY</span></td><td class="score-text">100</td><td class="score-text score-gold">150</td><td class="score-text score-night">200</td><td class="score-text score-morning">300</td><td class="score-text score-rainbow">1,000</td></tr>
+
+        <tr><td>比那名居天子 (新規)</td><td><span class="badge epic">EPIC</span></td><td class="score-text">350</td><td class="score-text score-gold">525</td><td class="score-text score-night">700</td><td class="score-text score-morning">1,050</td><td class="score-text score-rainbow">3,500</td></tr>
+        <tr><td>レイセン</td><td><span class="badge epic">EPIC</span></td><td class="score-text">300</td><td class="score-text score-gold">450</td><td class="score-text score-night">600</td><td class="score-text score-morning">900</td><td class="score-text score-rainbow">3,000</td></tr>
+        <tr><td>パチュリー・N</td><td><span class="badge epic">EPIC</span></td><td class="score-text">250</td><td class="score-text score-gold">375</td><td class="score-text score-night">500</td><td class="score-text score-morning">750</td><td class="score-text score-rainbow">2,500</td></tr>
+
+        <tr><td>魂魄妖夢</td><td><span class="badge rare">RARE</span></td><td class="score-text">10</td><td class="score-text score-gold">15</td><td class="score-text score-night">20</td><td class="score-text score-morning">30</td><td class="score-text score-rainbow">100</td></tr>
+        <tr><td>チルノ (新規)</td><td><span class="badge rare">RARE</span></td><td class="score-text">20</td><td class="score-text score-gold">30</td><td class="score-text score-night">40</td><td class="score-text score-morning">60</td><td class="score-text score-rainbow">200</td></tr>
+
+        <tr><td>十六夜咲夜</td><td><span class="badge common">COMMON</span></td><td class="score-text">5</td><td class="score-text score-gold">7.5</td><td class="score-text score-night">10</td><td class="score-text score-morning">15</td><td class="score-text score-rainbow">50</td></tr>
+        <tr><td>紅美鈴</td><td><span class="badge common">COMMON</span></td><td class="score-text">0</td><td class="score-text score-gold">0</td><td class="score-text score-night">0</td><td class="score-text score-morning">0</td><td class="score-text score-rainbow">0</td></tr>
+    </tbody>
+</table>
+</div>
+
+</body>
+</html>
